@@ -27,7 +27,7 @@ services:
       - "4328:4318"
 
   ntfy:
-    image: binwiederhier/ntfy:v2.38.3
+    image: binwiederhier/ntfy:v2.38.4
     command:
       - serve
     ports:
