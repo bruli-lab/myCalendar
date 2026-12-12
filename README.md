@@ -44,7 +44,7 @@ Hexagonal architecture with DDD, CQS and an internal event bus, built on [go-cor
 
 ## Requirements
 
-- Go 1.27.4 or later
+- Go 1.27.5 or later
 - [Task](https://taskfile.dev)
 - Docker, for the local environment and the infra and functional tests
 - A Google Cloud OAuth2 client with the Calendar and Tasks APIs enabled. Add `CALLBACK_URL` to its **Authorized redirect URIs**.
